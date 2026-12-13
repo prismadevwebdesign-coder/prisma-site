@@ -395,6 +395,10 @@ h1 em, h2 em { font-style: italic; color: var(--action); }
 .contact__item:hover { transform: translateY(-4px); border-color: var(--action); box-shadow: 0 24px 48px -28px rgba(16, 21, 47, .3); }
 .contact__item span { font: 600 .75rem/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: var(--action); }
 .contact__item strong { font: 400 clamp(1.1rem, 1rem + .8vw, 1.6rem)/1.2 var(--font-display); word-break: break-word; }
+.contact__item { min-height: 7.5rem; align-content: center; }
+.contact__item--featured { background: var(--action); border-color: var(--action); color: #fff; }
+.contact__item--featured span { color: var(--sky); }
+.contact__item--featured:hover { border-color: var(--night); }
 
 /* ===== RODAPÉ ===== */
 .footer { background: var(--night); color: #fff; padding-block: 4rem; border-top: 1px solid rgba(255, 255, 255, .1); }
@@ -409,6 +413,10 @@ h1 em, h2 em { font-style: italic; color: var(--action); }
   transition: opacity .9s var(--ease), transform .9s var(--ease), filter .9s var(--ease); }
 .reveal.is-in { opacity: 1; transform: none; filter: none; }
 :is(.principles, .cards, .services, .process, .about__text, .commitments, .values, .roadmap, .contact__list, .testimonials) .reveal:nth-child(2) { transition-delay: .1s; }
+.contact__list .reveal:nth-child(3) { transition-delay: .15s; }
+.contact__list .reveal:nth-child(4) { transition-delay: .2s; }
+.contact__list .reveal:nth-child(5) { transition-delay: .25s; }
+.contact__list .reveal:nth-child(6) { transition-delay: .3s; }
 :is(.principles, .cards, .services, .process, .commitments, .values, .roadmap, .testimonials) .reveal:nth-child(3) { transition-delay: .2s; }
 :is(.cards, .services, .process, .commitments, .values) .reveal:nth-child(4) { transition-delay: .3s; }
 
