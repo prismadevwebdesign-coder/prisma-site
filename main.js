@@ -39,6 +39,13 @@
     reveals.forEach(el => el.classList.add('is-in'));
   }
 
+  /* ---- Contagem de cliques nos links de contato ---- */
+  document.querySelectorAll('[data-link]').forEach(link => {
+    link.addEventListener('click', () => {
+      if (window.va) window.va('event', { name: 'link_click', data: { link: link.dataset.link } });
+    });
+  });
+
   /* ---- Etapas da seção 01 ---- */
   const section = document.querySelector('.scrolly');
   const device = section.querySelector('.device');
